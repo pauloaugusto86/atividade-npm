@@ -1,0 +1,11 @@
+{
+  "name": "@pauloamf/atividade-npm",
+  "version": "1.0.1",
+  "description": "Projeto de integração contínua",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "author": "Paulo Augusto",
+  "license": "MIT"
+}
