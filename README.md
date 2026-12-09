@@ -18,4 +18,3 @@ Integração Contínua.
 ## Executar testes
 
 npm test
->>>>>>> 9ccf7bd (feat: criação inicial do projeto)
